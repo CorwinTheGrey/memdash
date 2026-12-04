@@ -24,4 +24,8 @@ PixiJS, a single study engine, and product builds from one codebase. I build it 
 
 ## Demo
 
-![Clinic home](screenshots/walkthrough-github.mp4)
+## Walkthrough
+
+<video src="screenshots/walkthrough-github.mp4" width="720" controls></video>
+
+[One-minute walkthrough](screenshots/walkthrough-github.mp4)

@@ -21,3 +21,7 @@ PixiJS, a single study engine, and product builds from one codebase. I build it 
 ![MemDash study card](screenshots/study-card.png)
 ![Session in progress](screenshots/session.png)
 ![Clinic home](screenshots/home.png)
+
+## Demo
+
+![Clinic home](screenshots/walkthrough-github.mp4)
